@@ -1,0 +1,117 @@
+body {
+    background-color: rgb(0 101 189);
+    font: 100% Geneva, Tahoma, Verdana, sans-serif;
+}
+
+header{
+    color: rgb(229 247 246);
+    text-align: center;
+    padding-bottom: 10px;
+    background-color: rgb(0 101 189);
+    
+    img {
+        display: block;
+        
+        
+    }
+
+    /* border-bottom */
+    border-bottom-style: solid;
+    border-bottom-width: 10px;
+    border-bottom-color: rgb(229 247 246);
+    border-bottom-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+
+    /* border-left */
+    border-left-style: solid;
+    border-left-width: 5px;
+    border-left-color: rgb(229 247 246);
+    border-left-top-radius: 25px;
+    border-left-bottom-radius: 25px;
+
+    /* border-right */
+    border-right-style: solid;
+    border-right-width: 5px;
+    border-right-color: rgb(229 247 246);
+    border-right-top-radius: 25px;
+    border-right-bottom-radius: 25px;
+
+    /* border-top */
+    border-top-style: solid;
+    border-top-width: 50px;
+    border-top-color: rgb(0 101 189);
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+
+
+}
+
+nav{
+    background-color: rgb(229 247 246);
+    padding: 5px;
+    text-align: center;
+    text-color: rgb(229 247 246);
+    font-weight: bold;
+    font-size: 120%;
+    
+
+    /* border-radius */
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+ul
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #333333;
+    border-radius: 10px;
+    
+}
+
+ul li {
+  float: left;
+  
+}
+abbr{
+    color: rgb(0 101 189);
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: #111111;
+}
+
+header abbr{
+    color: brown;
+}
+
+main{
+    background-image: url(background.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+    float: left;
+    width: 300px;
+    padding: 50px;
+    margin: 50px;
+}
+
+aside{
+    float: right;
+    width: 300px;
+}
+
+footer{
+    clear: both;
+}
